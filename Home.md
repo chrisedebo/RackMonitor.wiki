@@ -19,27 +19,27 @@ I happened upon a 5 pack of pre-wired waterproof DS18B20 thermometer probes. Mos
 
 ## What do I need?
 To complete this project you will need the following:
-* Raspberry Pi + sd card - I used a model 3B with the Noobs 16gb microsd card.
-* DS18B20 Temperature probe(s) - One or more depending on your project and budget, I used pre-wired but the transistor style package will also work.
-* 1 x 4.7k&Omega; resistor - unless you have one you are likely to need to buy many...
-* 3 x Female-Female dupont Jumper wires of different colours - I recommend red, black and yellow
-* Vero board - Local electronics shop or ebay
-* Soldering Iron and solder
+* **Raspberry Pi + sd card** - I used a model 3B with the Noobs 16gb microsd card.
+* **DS18B20 Temperature probe(s)** - One or more depending on your project and budget, I used pre-wired waterproof units but the transistor style package will also work.
+* **1 x 4.7k&Omega; resistor** - unless you have one you are likely to need to buy many...
+* **3 x Female-Female dupont Jumper wires of different colours** - I recommend red, black and yellow
+* **Screw terminal/connector block**
 
 If you wish to make a connector board to allow you to easily replace/re-wire the probes, you will also need:
-* SIL header pin strips (optional)
-* dupont connectors and crimps (optional)
-* crimping tool
-* - Soldering iron and solder - These are not needed if using the crimping tool.
+* **SIL header pin strips**
+* **dupont connectors and crimps**
+* **0.25mm crimping tool**
+* **Vero board** - Local electronics shop or ebay
+* **Soldering Iron and solder**
 
 
 ## What needs to be done?
 Hardware:
-* Build connector board
+* **Build connector board**
 Software:
-* [[Set-up the Raspberry Pi]]
-* Clone this git repository
-* [[Install the metrics stack]]
-* [[Configure the sensors]]
-* Configure data collection
-* Configure grafana dashboards - https://grafana.com/dashboards/1443
+* **[[Set-up the Raspberry Pi]]**
+* **Clone this git repository**
+* **[[Install the metrics stack]]**
+* **[[Configure the sensors]]**
+* **Configure data collection**
+* **Configure grafana dashboards - https://grafana.com/dashboards/1443**
