@@ -24,11 +24,14 @@ To complete this project you will need the following:
 * 1 x 4.7k&Omega; resistor - unless you have one you are likely to need to buy many...
 * 3 x Female-Female dupont Jumper wires of different colours - I recommend red, black and yellow
 * Vero board - Local electronics shop or ebay
+* Soldering Iron and solder
 
 If you wish to make a connector board to allow you to easily replace/re-wire the probes, you will also need:
 * SIL header pin strips (optional)
 * dupont connectors and crimps (optional)
 * crimping tool
+* - Soldering iron and solder - These are not needed if using the crimping tool.
+
 
 ## What needs to be done?
 Hardware:
