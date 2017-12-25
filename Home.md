@@ -38,4 +38,4 @@ Software:
 * [[Install the metrics stack]]
 * [[Configure the sensors]]
 * Configure data collection
-* Configure grafana dashboards
+* Configure grafana dashboards - https://grafana.com/dashboards/1443
